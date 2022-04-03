@@ -1,3 +1,5 @@
-# Die Quellenkunde is a digital project to help people to work with source studies (цифровой проект, призванный помочь людям работать с источниковедением).
+# Die Quellenkunde
 
+Digital project to help people to work with source studies. [[English →|Home-en]]
+Цифровой проект, призванный помочь людям работать с источниковедением.
 
